@@ -218,7 +218,7 @@ export const portfolioData = {
         "React.js",
         
       ],
-      image: "/projects/Nexaimer-Tools.png",
+      image: "/projects/Nexaimer-tools.png",
       github: "https://github.com/kundan0921/nexaimer-pdf-tools",
       live: "https://tools.nexaimer.com/",
     },
