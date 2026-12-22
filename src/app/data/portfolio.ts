@@ -151,6 +151,25 @@ export const portfolioData = {
   ],
 
   projects: [
+      {
+      title: "JobNest – MERN Stack Job Portal",
+      description:
+        "JobNest is a full-stack job portal built using the MERN stack. ",
+      technologies: [
+        "Axios",
+        "Vite",
+        "React.js",
+        "Express.js",
+        "MongoDB",
+        "Node.js",
+        "JWT Authentication",
+        "Lucide React",
+      ],
+      image: "/projects/homepage.png",
+      github: "https://github.com/kundan0921/JobNest",
+      live: " https://job-nest-one-olive.vercel.app/",
+    },
+
     {
       title: "Cloud Storage Application",
       description:
@@ -183,6 +202,27 @@ export const portfolioData = {
       github: "https://github.com/kundan0921/My-Portfolio",
       live: "https://kundankumar.vercel.app/",
     },
+
+    {
+      title: "Nexaimer-Tools",
+      description:
+      "Nexaimer is about offering innovative, scalable, and customized technology solutions to empower businesses in the digital age..",
+      technologies: [
+        "Next.js 16",
+        "TypeScript",
+        "Tailwind CSS",
+        " PDF.js (pdfjs-dist)",
+        "	Browser APIs",
+        "	JSZip",
+        "Lucide React",
+        "React.js",
+        
+      ],
+      image: "/projects/Nexaimer-Tools.png",
+      github: "https://github.com/kundan0921/nexaimer-pdf-tools",
+      live: "https://tools.nexaimer.com/",
+    },
+
     {
       title: "Nexaimer",
       description:
@@ -209,6 +249,13 @@ export const portfolioData = {
   
 
   certificates: [
+    {
+      title: "Generative AI and LLMs for Developers",
+      organization: "LinkedIn",
+      date: "2026",
+      image: "/certificates/LinkedIn.jfif",
+      link: "/certificates/LinkedIn.jfif",
+    },
 
     {
       title: "Google Cloud Gen AI Academy APAC 2026",
